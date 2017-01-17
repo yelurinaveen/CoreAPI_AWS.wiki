@@ -1,4 +1,4 @@
-CoreAPI is a REST Service developed using Spring MVC, Spring Boot and Spring IO. It utilizes AWS RDS (MySQL) as DB and AWS S3 (File Storage) and gets deployed in a EC2 instance. it can be autoscaled into multiple EC2 instances depending on load.
+CoreAPI_AWS is a REST Service developed using Spring MVC, Spring Boot and Spring IO. It utilizes AWS RDS (MySQL) as DB and AWS S3 (File Storage) and gets deployed in a EC2 instance. It can be autoscaled into multiple EC2 instances depending on load.
 
 It basically exposes below services.
 
