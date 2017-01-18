@@ -5,7 +5,9 @@ Spring MVC is used for developing REST Service.
 Spring Boot (With Embedded Tomcat) and Spring IO is used for easy Bootstrapping. 
 More about [this](https://www.linkedin.com/pulse/simplify-spring-boot-development-using-io-naveen-chowdary?trk=prof-post)
 
-# DB Layer:
+# DB Layer: MySQL configured in AWS RDS is used as Database. Connecting to it is similar to any other Database connection my mentioning Driver, URL(Host &  Port) and Credentials.
+
+Hibernate is the JPA provider with Apache DBCP for connection pooling. Most of the [DB Configuration](https://github.com/yelurinaveen/CoreAPI_AWS/blob/master/src/main/java/com/adiye/happyhome/coreapi/utils/DBConfiguration.java) is pretty straight forward.
 
 # AWS S3:
 
@@ -24,4 +26,5 @@ File Upload
 ResponseBody vs ResponseEntity
 File Download)
 
-# Exception handling
+# Exception handling: [Controller Advice](https://github.com/yelurinaveen/CoreAPI_AWS/blob/master/src/main/java/com/adiye/happyhome/coreapi/exception/CoreAPIExceptionHandler.java) is created to handle exceptions at Global level and it does multiple ExceptionHandlers for each of the error types. The idea is to catch exception and return [Custom Error Response](https://github.com/yelurinaveen/CoreAPI_AWS/blob/master/src/main/java/com/adiye/happyhome/coreapi/exception/ErrorInfo.java) for each of the Exceptions.
+More about [this](https://spring.io/blog/2013/11/01/exception-handling-in-spring-mvc)
