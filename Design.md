@@ -4,7 +4,7 @@ Spring Boot (With Embedded Tomcat) and Spring IO is used for easy Bootstrapping.
 
 # DB Layer:
 
-## AWS S3:
+# AWS S3:
 
 AWS primarily exposes REST API for each of their services (S3, RDS, etc.,). There are wrappers built on top REST Service like AWS Console (Used by Admins), Command Line Interface (Devops & Developers) and SDK (Applications). COREAPI Service utilizes S3 to store profile pics and it uses Amazon SDK to interact with AWS S3 Service. 
 
