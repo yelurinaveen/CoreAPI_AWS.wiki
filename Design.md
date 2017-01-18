@@ -6,7 +6,7 @@ DB Layer
 
 ## AWS S3:
 
-       AWS primarily exposes REST API for each of their services (S3, RDS, etc.,). There are wrappers built on top REST Service like AWS Console (Used by Admins), Command Line Interface (Devops & Developers) and SDK (Applications). COREAPI Service utilizes S3 to store profile pics and it uses Amazon SDK to interact with AWS S3 Service. 
+AWS primarily exposes REST API for each of their services (S3, RDS, etc.,). There are wrappers built on top REST Service like AWS Console (Used by Admins), Command Line Interface (Devops & Developers) and SDK (Applications). COREAPI Service utilizes S3 to store profile pics and it uses Amazon SDK to interact with AWS S3 Service. 
 
 ### Steps for AWS S3 Access:
 * _Dependency management:_ Include AWS SDK BOM in dependency management and it in turn will manage the versions of all the dependencies.
