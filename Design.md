@@ -10,22 +10,22 @@ AWS S3 Access:
 Steps for AWS SDK Access:
 * Dependency management: Include AWS SDK BOM in dependency management and it in turn will manage the versions of all the dependencies.
 
-<dependencyManagement>
-<dependency>
-    <groupId>com.amazonaws</groupId>
-    <artifactId>aws-java-sdk-bom</artifactId>
-    <version>${aws-sdk-version}</version>
-    <type>pom</type>
-    <scope>import</scope>
-</dependency>	
-</dependencyManagement>
+	<dependencyManagement>
+	<dependency>
+	    <groupId>com.amazonaws</groupId>
+	    <artifactId>aws-java-sdk-bom</artifactId>
+	    <version>${aws-sdk-version}</version>
+	    <type>pom</type>
+	    <scope>import</scope>
+	</dependency>	
+	</dependencyManagement>
 
-<dependencies>
-<dependency>
-    <groupId>com.amazonaws</groupId>
-    <artifactId>aws-java-sdk-s3</artifactId>
-</dependency>
-</dependencies>
+	<dependencies>
+	<dependency>
+	    <groupId>com.amazonaws</groupId>
+	    <artifactId>aws-java-sdk-s3</artifactId>
+	</dependency>
+	</dependencies>
 
 * AWS S3 Service Client: Each AWS service has a service interface that has methods for each action in the service API and each service interface has a corresponding client builder you can use to construct an implementation of the service interface.
 
