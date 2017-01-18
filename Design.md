@@ -5,6 +5,11 @@ Spring MVC is used for developing REST Service.
 Spring Boot (With Embedded Tomcat) and Spring IO is used for easy Bootstrapping. 
 More about [this](https://www.linkedin.com/pulse/simplify-spring-boot-development-using-io-naveen-chowdary?trk=prof-post)
 
+By default the REST Service accepts JSON data and return JSON response. However in case of profile pic upload and download it is handled differently.
+
+File upload is handled through Spring MultiPartFile with file size limit configured as 4MB.
+File download is tricky as it has to return image/jpeg or json(for errors). Hence ResponseEntity is used to return response with different content type.
+
 # DB Layer: 
 
 MySQL configured in AWS RDS is used as Database. Connecting to it is similar to any other Database connection my mentioning Driver, URL(Host &  Port) and Credentials.
