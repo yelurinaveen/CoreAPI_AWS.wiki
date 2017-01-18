@@ -23,11 +23,6 @@ AWS primarily exposes REST API for each of their services (S3, RDS, etc.,). Ther
 * _**AWS Credential Configuration:**_ We use default credential provider and in current scenario it is designed to pick credentials depending on Environment type. In a Dev/Localhost environment A Developer will generally install AWS CLI and configures these credentials. In a Test/Stage/Production IAM Role configured for the EC2 instance will provide credentials.
 More about [this](http://docs.aws.amazon.com/sdk-for-java/v1/developer-guide/credentials.html)
 
-# User Controller Design 
-File Upload
-ResponseBody vs ResponseEntity
-File Download)
-
 # Exception handling: 
 [Controller Advice](https://github.com/yelurinaveen/CoreAPI_AWS/blob/master/src/main/java/com/adiye/happyhome/coreapi/exception/CoreAPIExceptionHandler.java) is created to handle exceptions at Global level and it does multiple ExceptionHandlers for each of the error types. The idea is to catch exception and return [Custom Error Response](https://github.com/yelurinaveen/CoreAPI_AWS/blob/master/src/main/java/com/adiye/happyhome/coreapi/exception/ErrorInfo.java) for each of the Exceptions.
 More about [this](https://spring.io/blog/2013/11/01/exception-handling-in-spring-mvc)
