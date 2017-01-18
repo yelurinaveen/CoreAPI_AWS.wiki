@@ -28,5 +28,6 @@ File Upload
 ResponseBody vs ResponseEntity
 File Download)
 
-# Exception handling: [Controller Advice](https://github.com/yelurinaveen/CoreAPI_AWS/blob/master/src/main/java/com/adiye/happyhome/coreapi/exception/CoreAPIExceptionHandler.java) is created to handle exceptions at Global level and it does multiple ExceptionHandlers for each of the error types. The idea is to catch exception and return [Custom Error Response](https://github.com/yelurinaveen/CoreAPI_AWS/blob/master/src/main/java/com/adiye/happyhome/coreapi/exception/ErrorInfo.java) for each of the Exceptions.
+# Exception handling: 
+[Controller Advice](https://github.com/yelurinaveen/CoreAPI_AWS/blob/master/src/main/java/com/adiye/happyhome/coreapi/exception/CoreAPIExceptionHandler.java) is created to handle exceptions at Global level and it does multiple ExceptionHandlers for each of the error types. The idea is to catch exception and return [Custom Error Response](https://github.com/yelurinaveen/CoreAPI_AWS/blob/master/src/main/java/com/adiye/happyhome/coreapi/exception/ErrorInfo.java) for each of the Exceptions.
 More about [this](https://spring.io/blog/2013/11/01/exception-handling-in-spring-mvc)
