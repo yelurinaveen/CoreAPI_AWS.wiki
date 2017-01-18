@@ -11,24 +11,11 @@ AWS primarily exposes REST API for each of their services (S3, RDS, etc.,). Ther
 ### Steps for AWS S3 Access:
 * _Dependency management:_ Include AWS SDK BOM in dependency management and it in turn will manage the versions of all the dependencies.
 
-	`<dependencyManagement>`
-	`<dependency>`
-	    `<groupId>com.amazonaws</groupId>`
-	    `<artifactId>aws-java-sdk-bom</artifactId>`
-	    `<version>${aws-sdk-version}</version>`
-	    `<type>pom</type>`
-	    `<scope>import</scope>`
-	`</dependency>	`
-	`</dependencyManagement>`
+* _AWS S3 Service Client:_ Each AWS service has a service interface that has methods for each action in the service API and each service interface has a corresponding client builder you can use to construct an implementation of the service interface and a builder can create multiple clients with the same configuration. More about [this](http://docs.aws.amazon.com/sdk-for-java/v1/developer-guide/creating-clients.html)
 
-	`<dependencies>`
-	`<dependency>`
-	    `<groupId>com.amazonaws</groupId>`
-	    `<artifactId>aws-java-sdk-s3</artifactId>`
-	`</dependency>`
-	`</dependencies>`
+* AWS Credential Configuration: We use default credential provider and in current scenario it is designed to pick credentials in below way.
 
-* _AWS S3 Service Client:_ Each AWS service has a service interface that has methods for each action in the service API and each service interface has a corresponding client builder you can use to construct an implementation of the service interface.
-
+Dev or Local ENV : Configured AWS profile credentials. A Developer will generally install AWS CLI and            configures these credentials.
+Test/Stage EC2 Instance : IAM Role configured for the instance
 User Controller Design (File Upload/ResponseBody vs ResponseEntity/File Download)
 Exception handling
